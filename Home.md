@@ -19,3 +19,8 @@ _"CADD is a tool for scoring the deleteriousness of single nucleotide variants a
 * _"an intolerance scoring system that assesses whether genes have relatively more or less functional genetic variation than expected based on the apparently neutral variation found in the gene"_
 
 2. [Figure 1: Relationship of scaled C scores and categorical variant consequences.](http://www.nature.com/ng/journal/v46/n3/fig_tab/ng.2892_F1.html)
+
+
+## Design Assets:
+
+1. [Adobe Kuler Swatch](https://color.adobe.com/Peril-color-theme-6036143)
